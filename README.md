@@ -15,6 +15,4 @@ Contact
 
 Mail : oyunchan9@gmail.com
 
-Instargram : [oh_xhan](https://www.instagram.com/oh_xhan/)
-
 Linkedin : [오윤찬](https://www.linkedin.com/in/%EC%9C%A4%EC%B0%AC-%EC%98%A4-552571319/)
