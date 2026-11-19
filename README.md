@@ -1,8 +1,5 @@
 # 👋 Hi, Welcome to my profile.
 
-### 👨🏻‍💻 &nbsp;About Me - [Portfolio](https://noiseless-scowl-875.notion.site/7d6084ace7e44b69ac52cf58923df384)
-
-
 Backend Developer, Yunchan Oh
 ----------------------------------------------------
 저는 IT와 개발에 열정을 가진 학습자로서, 단순한 작업 수행을 넘어 깊이 있는 결과물을 목표로 합니다. <br>
